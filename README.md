@@ -1,6 +1,6 @@
 ## Pranay Sharma
 
-Junior in Computer Science at Arizona State University, with a Minor in Business. Class of 2027.
+Junior Computer Science student at Arizona State University, with a Minor in Business. Class of 2027.
 
 I don't just study technology; I leverage it to build meaningful change. I believe every line of code should have a purpose, and every project should push a boundary.
 
