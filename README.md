@@ -1,16 +1,13 @@
-## Hi there 👋
+## Pranay Sharma
 
-<!--
-**pranaysharma13/pranaysharma13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior in Computer Science at Arizona State University, with a Minor in Business. Class of 2027.
 
-Here are some ideas to get you started:
+I don't just study technology; I leverage it to build meaningful change. I believe every line of code should have a purpose, and every project should push a boundary.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Full notebook
+
+The portfolio, with selected works and adjacent inquiries, lives at **[pranaysharma13.github.io](https://pranaysharma13.github.io/)**.
+
+### Contact
+
+`pshar147@asu.edu`  ·  [linkedin.com/in/pranaysharma13](https://linkedin.com/in/pranaysharma13)
