@@ -6,7 +6,7 @@ I don't just study technology; I leverage it to build meaningful change. I belie
 
 ### Full notebook
 
-The portfolio, with selected works and adjacent inquiries, lives at **[pranaysharma13.github.io](https://pranaysharma13.github.io/)**.
+The portfolio, with selected works and adjacent inquiries, lives at **[sharmapranay.com](https://sharmapranay.com/)**.
 
 ### Contact
 
