@@ -1,13 +1,46 @@
-## Pranay Sharma
+# Pranay Sharma
 
-Senior Computer Science student at Arizona State University, with a Minor in Business. Class of 2027.
+Computer Science at Arizona State University, minor in Business · Class of 2027 · Tempe, Arizona
 
-I don't just study technology; I leverage it to build meaningful change. I believe every line of code should have a purpose, and every project should push a boundary.
+I build software where the checking matters as much as the code: an AI agent that can't approve its own payments, forecasting models measured against honest baselines, a learning platform with no trackers. Currently looking for new-grad roles in software engineering and machine learning.
 
-### Full notebook
+### Now
 
-The portfolio, with selected works and adjacent inquiries, lives at **[sharmapranay.com](https://sharmapranay.com/)**.
+Technology Consultant at ASU's Tech Hub, where I'm also building an AI support chatbot for the Tech Hub website on ASU's CreateAI platform.
+
+### Selected works
+
+**№ 01 · [Clerk](https://github.com/pranaysharma13/countersign)**<br>
+AI accounts-payable agent, built with a team of three at Cal Hacks 13.0. Checks invoices against quotes, POs and emails; caught 28/28 issues with no false alarms across 18 graded scenarios. The AI can't approve or pay.<br>
+<sub>Python · TypeScript · Claude API · Next.js</sub>
+
+**№ 02 · [Stock Movement Predictor](https://github.com/pranaysharma13/stock-movement-predictor)**<br>
+PyTorch LSTM trained on 20 years of data. It beat a volatility baseline at predicting move size on 3 of 4 stocks. Direction turned out unpredictable, and the statistical tests say so. A live forward test runs on GitHub Actions every weekday.<br>
+<sub>Python · PyTorch</sub>
+
+**№ 03 · [Premier League Prediction Model](https://github.com/pranaysharma13/PL_2026-27_Predictions)**<br>
+Dixon-Coles model with an xG-based likelihood and 20,000 Monte Carlo season simulations, calibrated so its 80% intervals cover 79.3% of outcomes (up from 68.6%).<br>
+<sub>Python · NumPy · SciPy</sub>
+
+**№ 04 · [BigOwl](https://github.com/pranaysharma13/BigOwl)** · [live](https://bigowl.vercel.app)<br>
+Interactive DSA learning platform: step-by-step visualizers for 63 CLRS topics and 21 interview patterns, with a "predict the next step" mode. Local-first, no trackers, 120 CI-run tests.<br>
+<sub>React · TypeScript · Supabase</sub>
+
+Everything else, including data work with Intel's Sustainability Team, is in the full notebook at [sharmapranay.com](https://sharmapranay.com).
+
+### Lately
+
+<!-- LANGUAGES:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="Language breakdown" width="800">
+</picture>
+<!-- LANGUAGES:END -->
+
+<!-- RECENT:START -->
+Recently active: appears after the first run.
+<!-- RECENT:END -->
 
 ### Contact
 
-`pshar147@asu.edu`  ·  [linkedin.com/in/pranaysharma13](https://linkedin.com/in/pranaysharma13)
+pshar147@asu.edu · [LinkedIn](https://linkedin.com/in/pranaysharma13) · [sharmapranay.com](https://sharmapranay.com)
