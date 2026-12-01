@@ -33,12 +33,16 @@ Everything else, including data work with Intel's Sustainability Team, is in the
 <!-- LANGUAGES:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown" width="800">
+  <img src="assets/languages-light.svg" alt="Language breakdown: Jupyter Notebook 31%, HTML 21%, Java 16%, Python 13%, Other 19%" width="800">
 </picture>
+
+Most of my code, across public and private repositories, is in Jupyter Notebook, HTML and Java.
 <!-- LANGUAGES:END -->
 
 <!-- RECENT:START -->
-Recently active: appears after the first run.
+Recently active: [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 1</sub> · [LedgerVoice](https://github.com/pranaysharma13/LedgerVoice) <sub>Nov 28</sub> · [PL_2026-27_Predictions](https://github.com/pranaysharma13/PL_2026-27_Predictions) <sub>Nov 26</sub> · [pranaysharma13.github.io](https://github.com/pranaysharma13/pranaysharma13.github.io) <sub>Nov 26</sub>
+
+<sub>This section is kept current by a GitHub Action in this repository.</sub>
 <!-- RECENT:END -->
 
 ### Contact
