@@ -2,7 +2,7 @@
 
 Computer Science at Arizona State University, minor in Business · Class of 2027 · Tempe, Arizona
 
-I build software where the checking matters as much as the code: an AI agent that can't approve its own payments, forecasting models measured against honest baselines, a learning platform with no trackers. Currently looking for new-grad roles in software engineering and machine learning.
+I build software where the checking matters as much as the code: an AI agent that can't approve its own payments, forecasting models measured against honest baselines, a learning platform with no trackers. Currently looking for new-grad roles in software engineering and AI/ML.
 
 ### Now
 
