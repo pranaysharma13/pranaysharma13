@@ -33,7 +33,7 @@ Everything else, including data work with Intel's Sustainability Team, is in the
 <!-- LANGUAGES:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown: Python 45%, TypeScript 20%, JavaScript 16%, C 7.3%, C++ 3.9%, CSS 2.7%, Other 5.8%" width="800">
+  <img src="assets/languages-light.svg" alt="Language breakdown: Python 46%, TypeScript 20%, JavaScript 16%, C 7.5%, C++ 4.0%, Makefile 1.7%, Other 4.3%" width="800">
 </picture>
 
 Most of my code, across public and private repositories, is in Python, TypeScript and JavaScript.
