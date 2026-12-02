@@ -95,6 +95,10 @@ def load_config() -> dict:
     }
     if CONFIG.exists():
         defaults.update(json.loads(CONFIG.read_text(encoding="utf-8")))
+        # Repos that must not be named in this public repo (e.g. private ones) come
+        # # from the EXCLUDE_REPOS secret as a comma-separated list. Never printed.
+    hidden = [n.strip() for n in os.environ.get("EXCLUDE_REPOS", "").split(",") if n.strip()]
+    defaults["exclude_repos"] = list(defaults["exclude_repos"]) + hidden
     return defaults
 
 

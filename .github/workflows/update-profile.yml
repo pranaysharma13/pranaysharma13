@@ -28,6 +28,7 @@ jobs:
       - name: Refresh languages and recent repos
         env:
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          EXCLUDE_REPOS: ${{ secrets.EXCLUDE_REPOS }}
         run: python3 scripts/update_profile.py
 
       - name: Commit if anything changed
