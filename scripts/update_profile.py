@@ -68,12 +68,12 @@ query($cursor: String) {
 # segments stay distinct; 2px gaps separate them as well.
 PALETTE = {
     "light": {
-        "segments": ["#1f2328", "#4b535c", "#77808a", "#a2aab3", "#c5ccd3", "#e1e6eb"],
+        "segments": ["#1f2328", "#424a53", "#656d76", "#8c959f", "#afb8c1", "#ccd3da", "#e3e8ec"],
         "text": "#1f2328",
         "muted": "#59636e",
     },
     "dark": {
-        "segments": ["#f0f6fc", "#c3cbd4", "#939ca6", "#6a737d", "#474f58", "#30363d"],
+        "segments": ["#f0f6fc", "#c9d1d9", "#a1a9b2", "#7d8590", "#5a626b", "#3f464f", "#2b3139"],
         "text": "#e6edf3",
         "muted": "#9198a1",
     },

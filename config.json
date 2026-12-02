@@ -1,5 +1,5 @@
 {
-  "top_languages": 5,
+  "top_languages": 6,
   "exclude_languages": ["Jupyter Notebook", "HTML"],
   "exclude_repos": ["pranaysharma13.github.io"],
   "recent_count": 4,
