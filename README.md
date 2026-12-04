@@ -13,7 +13,7 @@ Technology Consultant at ASU's Tech Hub, where I'm also building an AI support c
 <!-- LANGUAGES:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown: Python 45%, TypeScript 20%, JavaScript 16%, C 7.3%, C++ 3.9%, Other 8.5%" width="800">
+  <img src="assets/languages-light.svg" alt="Language breakdown: Python 45%, TypeScript 20%, JavaScript 16%, C 7.3%, C++ 3.9%, Other 8.7%" width="800">
 </picture>
 
 Most of my code, across public and private repositories, is in Python, TypeScript and JavaScript.
