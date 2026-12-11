@@ -27,7 +27,7 @@ Recently active: [LedgerVoice](https://github.com/pranaysharma13/LedgerVoice) <s
 
 ### Selected works
 
-**№ 01 · [Clerk](https://github.com/pranaysharma13/countersign)**<br>
+**№ 01 · [Clerk](https://github.com/pranaysharma13/countersign)** · [live](https://clerkai-calhacks.vercel.app/)<br>
 AI accounts-payable agent, built with a team of three at Cal Hacks 13.0. Checks invoices against quotes, POs and emails; caught 28/28 issues with no false alarms across 18 graded scenarios. The AI can't approve or pay.<br>
 <sub>Python · TypeScript · Claude API · Next.js</sub>
 
