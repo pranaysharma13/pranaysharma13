@@ -13,14 +13,14 @@ Technology Consultant at ASU's Tech Hub, where I'm also building an AI support c
 <!-- LANGUAGES:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown: Python 47%, TypeScript 20%, JavaScript 15%, C 6.9%, C++ 3.7%, Other 8.5%" width="800">
+  <img src="assets/languages-light.svg" alt="Language breakdown: Python 48%, TypeScript 20%, JavaScript 14%, C 6.6%, C++ 3.5%, Other 8.2%" width="800">
 </picture>
 
 Most of my code, across public and private repositories, is in Python, TypeScript and JavaScript.
 <!-- LANGUAGES:END -->
 
 <!-- RECENT:START -->
-Recently active: [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 12</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 11</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 11</sub> · [LedgerVoice](https://github.com/pranaysharma13/LedgerVoice) <sub>Dec 11</sub>
+Recently active: [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 13</sub> · [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 12</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 11</sub> · [LedgerVoice](https://github.com/pranaysharma13/LedgerVoice) <sub>Dec 11</sub>
 
 <sub>This section is kept current by a GitHub Action in this repository.</sub>
 <!-- RECENT:END -->
