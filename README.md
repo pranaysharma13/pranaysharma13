@@ -20,7 +20,7 @@ Most of my code, across public and private repositories, is in Python, TypeScrip
 <!-- LANGUAGES:END -->
 
 <!-- RECENT:START -->
-Recently active: [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 20</sub> · [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 19</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 17</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 13</sub>
+Recently active: [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 22</sub> · [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 20</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 17</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 13</sub>
 
 <sub>This section is kept current by a GitHub Action in this repository.</sub>
 <!-- RECENT:END -->
