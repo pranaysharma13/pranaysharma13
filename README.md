@@ -13,14 +13,14 @@ Technology Consultant at ASU's Tech Hub, where I'm also building an AI support c
 <!-- LANGUAGES:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown: Python 42%, TypeScript 29%, JavaScript 12%, C 5.8%, C++ 3.1%, Other 7.4%" width="800">
+  <img src="assets/languages-light.svg" alt="Language breakdown: Python 42%, TypeScript 31%, JavaScript 12%, C 5.4%, C++ 3.4%, Other 6.9%" width="800">
 </picture>
 
 Most of my code, across public and private repositories, is in Python, TypeScript and JavaScript.
 <!-- LANGUAGES:END -->
 
 <!-- RECENT:START -->
-Recently active: [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 24</sub> · [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 20</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 17</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 13</sub>
+Recently active: [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 25</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 25</sub> · [matching-engine](https://github.com/pranaysharma13/matching-engine) <sub>Dec 25</sub> · [options-pricer](https://github.com/pranaysharma13/options-pricer) <sub>Dec 25</sub>
 
 <sub>This section is kept current by a GitHub Action in this repository.</sub>
 <!-- RECENT:END -->
