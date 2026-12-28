@@ -13,14 +13,14 @@ Technology Consultant at ASU's Tech Hub, where I'm also building an AI support c
 <!-- LANGUAGES:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown: Python 39%, TypeScript 37%, JavaScript 10.0%, C 4.6%, C++ 3.2%, Other 6.0%" width="800">
+  <img src="assets/languages-light.svg" alt="Language breakdown: TypeScript 43%, Python 36%, JavaScript 8.9%, C 4.1%, C++ 2.8%, Other 5.3%" width="800">
 </picture>
 
-Most of my code, across public and private repositories, is in Python, TypeScript and JavaScript.
+Most of my code, across public and private repositories, is in TypeScript, Python and JavaScript.
 <!-- LANGUAGES:END -->
 
 <!-- RECENT:START -->
-Recently active: [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 27</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 27</sub> · [matching-engine](https://github.com/pranaysharma13/matching-engine) <sub>Dec 25</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 25</sub>
+Recently active: [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 28</sub> · [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 28</sub> · [matching-engine](https://github.com/pranaysharma13/matching-engine) <sub>Dec 25</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 25</sub>
 
 <sub>This section is kept current by a GitHub Action in this repository.</sub>
 <!-- RECENT:END -->
