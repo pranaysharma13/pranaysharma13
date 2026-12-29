@@ -20,7 +20,7 @@ Most of my code, across public and private repositories, is in TypeScript, Pytho
 <!-- LANGUAGES:END -->
 
 <!-- RECENT:START -->
-Recently active: [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 28</sub> · [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 28</sub> · [matching-engine](https://github.com/pranaysharma13/matching-engine) <sub>Dec 25</sub> · [BigOwl](https://github.com/pranaysharma13/BigOwl) <sub>Dec 25</sub>
+Recently active: [stock-movement-predictor](https://github.com/pranaysharma13/stock-movement-predictor) <sub>Dec 29</sub> · [counterpress](https://github.com/pranaysharma13/counterpress) <sub>Dec 28</sub> · [eulers-lens](https://github.com/pranaysharma13/eulers-lens) <sub>Dec 28</sub> · [matching-engine](https://github.com/pranaysharma13/matching-engine) <sub>Dec 25</sub>
 
 <sub>This section is kept current by a GitHub Action in this repository.</sub>
 <!-- RECENT:END -->
